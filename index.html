@@ -1,168 +1,147 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>W3.CSS Template</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-    html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
-    </style>
-  </head>
-<body class="w3-light-grey">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohit Pachauri — Software Engineer specializing in PHP, Laravel, APIs and CRM automation.">
+  <meta name="theme-color" content="#090e1a">
+  <title>Mohit Pachauri | Software Engineer & Laravel Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="Mohit Pachauri home">MP<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="assets/Mohit_Pachauri_Resume.pdf" download><i class="fa-solid fa-download"></i> Resume</a>
+      </div>
+    </nav>
+  </header>
 
-<!-- Page Container -->
-<div class="w3-content w3-margin-top" style="max-width:1400px;">
-
-  <!-- The Grid -->
-  <div class="w3-row-padding">
-  
-    <!-- Left Column -->
-    <div class="w3-third">
-    
-      <div class="w3-white w3-text-grey w3-card-4">
-        <div class="w3-display-container">
-          <img src="https://img.freepik.com/premium-vector/user-profile-icon-flat-style-member-avatar-vector-illustration-isolated-background-human-permission-sign-business-concept_157943-15752.jpg" style="width:100%" alt="Avatar">
-          <div class="w3-display-bottomleft w3-container w3-text-black">
-            <h2>Mohit Pachauri</h2>
-          </div>
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR THE RIGHT OPPORTUNITY</div>
+        <p class="hero-kicker">PHP / LARAVEL DEVELOPER <span>•</span> SOFTWARE ENGINEER</p>
+        <h1>Building reliable<br>web experiences &<br><span class="gradient-text">smart integrations.</span></h1>
+        <p class="hero-intro">Hi, I'm <strong>Mohit Pachauri</strong> — a Software Engineer focused on backend development, Laravel applications, API integrations and CRM automation.</p>
+        <div class="hero-tags">
+          <span>PHP & Laravel</span><span>REST APIs</span><span>MySQL</span><span>GHL / HubSpot</span>
         </div>
-        <div class="w3-container">
-          <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-teal"></i>Software Developer</p>
-          <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>Mathura, UP</p>
-          <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>mohitpachauri.info@gmail.com</p>
-          <p><i class="fa fa-phone fa-fw w3-margin-right w3-large w3-text-teal"></i>6399058406</p>
-          <hr>
-
-          <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Skills</b></p>
-          <p>HTML & Bootstrap</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:85%">85%</div>
-          </div>
-          <p>CSS</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">
-              <div class="w3-center w3-text-white">80%</div>
-            </div>
-          </div>
-          <p>PHP</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">80%</div>
-          </div>
-          <p>Laravel</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:70%">70%</div>
-          </div>
-          <p>JS</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:60%">60%</div>
-          </div>
-          <p>JQ</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:60%">60%</div>
-          </div>
-           <p>Autometion</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:60%">80%</div>
-          </div>
-          <br>
-
-          <p class="w3-large w3-text-theme"><b><i class="fa fa-globe fa-fw w3-margin-right w3-text-teal"></i>Languages</b></p>
-          <p>Hindi</p>
-          <p>English</p>
-          
-          
-          <br>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Projects <i class="fa-solid fa-arrow-down"></i></a>
+          <a class="btn btn-outline" href="#contact">Contact Me <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          <a class="btn btn-resume" href="assets/Mohit_Pachauri_Resume.pdf" download><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
         </div>
-      </div><br>
-
-    <!-- End Left Column -->
-    </div>
-
-    <!-- Right Column -->
-    <div class="w3-twothird">
-    
-      <div class="w3-container w3-card w3-white w3-margin-bottom">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Work Experience</h2>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Back End Developer</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>April 2022 - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-          <ul>
-              <li>Skilled in full-stack development, with hands-on experience in building end-to-end solutions using Laravel for backend development, coupled with expertise in front-end technologies such as HTMLs or Bootstrap for seamless user experiences.</li>
-              <li>Proficient in developing robust and scalable web applications using the Laravel PHP framework, with a strong focus on code quality, performance optimization, and adherence to best practices.</li>
-          </ul>
-          
-          <hr>
+        <div class="social-links">
+          <a href="https://github.com/dynemopa" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:mohitpachauri.info@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+          <a href="tel:+916399058406" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
         </div>
       </div>
-
-      <div class="w3-container w3-card w3-white">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Education</h2>
-        
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Master of Computer Application</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2020 - 2022</h6>
-          <p>Master Degree</p>
-          <hr>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="photo-frame">
+          <div class="photo-topline"><span>DEVELOPER PROFILE</span><span class="live-dot"></span></div>
+          <img src="assets/profile-placeholder.svg" alt="Replace this placeholder with Mohit's profile photo" class="profile-photo" id="profilePhoto">
+          <div class="photo-caption"><span class="caption-mark">&lt;/&gt;</span><div><strong>Mohit Pachauri</strong><small>Software Engineer · iQuincesoft</small></div></div>
         </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Bachelor of Computer Application</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2017 - 2020</h6>
-          <p>Bachelor Degree</p><br>
+        <div class="floating-card card-code"><span class="mini-dot"></span> Laravel <b>+</b> APIs</div>
+        <div class="floating-card card-exp"><strong>4+ yrs</strong><small>Experience</small></div>
+        <div class="hero-grid"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading reveal"><span class="section-label">01 / ABOUT ME</span><h2>A developer who enjoys turning ideas into <span class="gradient-text">working solutions.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-copy glass reveal">
+          <p>I’m a Software Engineer with <strong>4+ years of experience</strong> building web applications, backend systems and integrations. I enjoy solving problems, creating clean logic, learning new technologies and delivering practical solutions that help businesses work smarter.</p>
+          <p>My work includes PHP and Laravel development, REST API integrations, CRM platforms and automation workflows. I like understanding how systems connect and finding reliable ways to make them work together.</p>
+          <div class="about-facts">
+            <div><span class="fact-icon"><i class="fa-solid fa-graduation-cap"></i></span><span><small>Education</small><strong>MCA · 2022</strong></span></div>
+            <div><span class="fact-icon"><i class="fa-solid fa-location-dot"></i></span><span><small>Based in</small><strong>Mathura, India</strong></span></div>
+            <div><span class="fact-icon"><i class="fa-solid fa-briefcase"></i></span><span><small>Current role</small><strong>Software Engineer</strong></span></div>
+          </div>
+        </div>
+        <div class="stats-grid reveal">
+          <article class="stat-card"><strong class="counter" data-count="4">0</strong><span>+ Years experience</span></article>
+          <article class="stat-card"><strong>MCA</strong><span>Postgraduate degree</span></article>
+          <article class="stat-card"><strong>API</strong><span>Integrations & automation</span></article>
+          <article class="stat-card"><strong>PHP</strong><span>Backend development</span></article>
         </div>
       </div>
-<div class="w3-container w3-card w3-white" style="margin-top:15px">
-        <h2 class=“w3-text-grey w3-padding-16”><i class=“fa fa-laptop fa-fw w3-margin-right w3-xxlarge w3-text-teal”></i>Projects</h2>
-        <div class=“w3-container”>
-          <h5 class=“w3-text-green”><b>Got Gas</b></h5>
-          <p>
-           <h5>Description:</h5>
-            <span>The "Got Gas" website facilitates the seamless ordering and delivery of various sizes and types of cylinders, ensuring efficient and convenient delivery to your doorstep.</span>
-            <h6>Role & Responsibilities</h6>
-            <li>Role in the project(Laravel Developer).</li>
-            <li>Responsibilities in the project( design, development,testing, and deployment).</li>
-            <h6>Technologies & Tools</h6>
-            <li>Laravel, JavaScript, CSS, Bootstrap</li>
-            <li>Create API For Mobile App In Laravel.</li>
-            <h6>Links:
-            </h6>
-          </p>
-          <hr>
-        </div>
-        <div class=“w3-container”>
-          <h5 class=“w3-text-green”><b>Osprey Wields</b></h5>
-         <p>
-           <h5>Description:</h5>
-            <span>Osprey Wilds is a 501(c)(3) public charity, residential environmental learning center and conference & retreat center nestled on the shores of Grindstone Lake in east-central Minnesota. </span>
-            <h6>Role & Responsibilities</h6>
-            <li>Role in the project( Laravel Developer, Designed).</li>
-            <li>Responsibilities in the project( design, development,testing, and deployment).</li>
-            <h6>Technologies & Tools</h6>
-            <li>Laravel, JavaScript, CSS, Bootstrap</li>
-            <h6>Links :
-            <span class=“w3-text-teal”>
-            <i class=“fa fa-apple fa-fw w2-margin-right”></i><a href="https://ospreywilds.org/" target=“new_tab”>Osprey Wields , </a>
-            <i class=“fa fa-google fa-fw w2-margin-right”></i><a href="https://aerie.ospreywilds.org/" target=“new_tab”>Osprey Wields Task Manager</a>
-          </span></h6>
-          <h6>And Many More....</h6>
-          </p>
-          <hr>
-        </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading reveal"><span class="section-label">02 / TOOLKIT</span><h2>Skills & <span class="gradient-text">technologies.</span></h2><p>Tools I use to build, connect and improve digital products.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card glass reveal"><div class="skill-icon"><i class="fa-solid fa-code"></i></div><h3>Backend Development</h3><div class="skill-list"><span>PHP</span><span>Laravel</span><span>Core PHP</span><span>REST API Development</span></div></article>
+        <article class="skill-card glass reveal"><div class="skill-icon"><i class="fa-solid fa-database"></i></div><h3>Database & Frontend</h3><div class="skill-list"><span>MySQL</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span></div></article>
+        <article class="skill-card glass reveal"><div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div><h3>Integrations & CRM</h3><div class="skill-list"><span>GoHighLevel</span><span>HubSpot</span><span>Make.com</span><span>Zapier</span><span>Webhooks</span></div></article>
+        <article class="skill-card glass reveal"><div class="skill-icon"><i class="fa-solid fa-gears"></i></div><h3>Workflow & Delivery</h3><div class="skill-list"><span>API Integration</span><span>Automation</span><span>Debugging</span><span>Testing</span><span>Git / GitHub</span></div></article>
       </div>
-    <!-- End Right Column -->
-    </div>
-    
-    
-  <!-- End Grid -->
-  </div>
-  
-  <!-- End Page Container -->
-</div>
+    </section>
 
-<!-- Footer. This section contains an ad for W3Schools Spaces. You can leave it to support us. -->
+    <section class="section container" id="experience">
+      <div class="section-heading reveal"><span class="section-label">03 / EXPERIENCE</span><h2>Where I've <span class="gradient-text">worked.</span></h2></div>
+      <div class="timeline reveal">
+        <div class="timeline-marker"></div>
+        <article class="experience-card glass">
+          <div class="experience-top"><div><span class="section-label">APRIL 2022 — PRESENT</span><h3>Software Engineer</h3><h4>iQuincesoft</h4></div><span class="current-pill"><i class="fa-solid fa-circle"></i> Current</span></div>
+          <p>Developing and maintaining web applications, custom backend features, API integrations and CRM automation solutions across client projects.</p>
+          <ul><li>Develop and maintain PHP / Laravel applications and backend functionality.</li><li>Build and integrate REST APIs, webhooks and third-party platforms.</li><li>Work with GoHighLevel, HubSpot, Make.com and Zapier for CRM workflows.</li><li>Troubleshoot issues, validate data flows and test automation scenarios.</li></ul>
+        </article>
+      </div>
+    </section>
 
+    <section class="section container" id="projects">
+      <div class="section-heading reveal"><span class="section-label">04 / SELECTED WORK</span><h2>Projects I've <span class="gradient-text">contributed to.</span></h2><p>A selection of development and integration work.</p></div>
+      <div class="projects-grid">
+        <article class="project-card glass reveal"><div class="project-art gas-art"><i class="fa-solid fa-truck-fast"></i><span>01 / WEB APPLICATION</span></div><div class="project-content"><h3>Got Gas</h3><p>Gas cylinder ordering and delivery website supporting different cylinder sizes and types. Worked on Laravel development, APIs, UI, testing and deployment.</p><div class="project-stack"><span>Laravel</span><span>JavaScript</span><span>Bootstrap</span></div></div></article>
+        <article class="project-card glass reveal"><div class="project-art wild-art"><i class="fa-solid fa-leaf"></i><span>02 / NONPROFIT PLATFORM</span></div><div class="project-content"><h3>Osprey Wilds</h3><p>Website and task-management solution for a nonprofit residential environmental learning and retreat center.</p><div class="project-stack"><span>Laravel</span><span>JavaScript</span><span>CSS</span></div></div></article>
+        <article class="project-card glass reveal"><div class="project-art crm-art"><i class="fa-solid fa-share-nodes"></i><span>03 / INTEGRATION</span></div><div class="project-content"><h3>CRM & Automation</h3><p>Custom integrations and workflow automation connecting CRM platforms, APIs, webhooks and business processes.</p><div class="project-stack"><span>GoHighLevel</span><span>HubSpot</span><span>Make.com</span><span>Zapier</span></div></div></article>
+      </div>
+    </section>
 
+    <section class="section container" id="approach">
+      <div class="section-heading reveal"><span class="section-label">05 / MY APPROACH</span><h2>Understand. Build. <span class="gradient-text">Improve.</span></h2></div>
+      <div class="approach-grid">
+        <article class="approach-card reveal"><b>01</b><i class="fa-regular fa-lightbulb"></i><h3>Understand</h3><p>Clarify requirements, identify edge cases and define a practical approach.</p></article>
+        <article class="approach-card reveal"><b>02</b><i class="fa-solid fa-terminal"></i><h3>Build</h3><p>Write maintainable code and connect the systems needed to solve the problem.</p></article>
+        <article class="approach-card reveal"><b>03</b><i class="fa-solid fa-vial-circle-check"></i><h3>Test & Improve</h3><p>Validate workflows, fix issues and keep improving the final solution.</p></article>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading reveal"><span class="section-label">06 / GET IN TOUCH</span><h2>Let's build something <span class="gradient-text">useful.</span></h2><p>Have a project, opportunity or an interesting problem? Send me a message.</p></div>
+      <div class="contact-grid">
+        <div class="contact-info glass reveal"><h3>Contact details</h3><p>I'm open to backend development, Laravel and software integration opportunities. I'd be happy to connect.</p>
+          <a href="mailto:mohitpachauri.info@gmail.com"><i class="fa-regular fa-envelope"></i><span><small>Email</small>mohitpachauri.info@gmail.com</span></a>
+          <a href="tel:+916399058406"><i class="fa-solid fa-phone"></i><span><small>Phone</small>+91 6399058406</span></a>
+          <div class="contact-detail"><i class="fa-solid fa-location-dot"></i><span><small>Location</small>Mathura, Uttar Pradesh, India</span></div>
+          <a href="https://github.com/dynemopa" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i><span><small>GitHub</small>github.com/dynemopa</span></a>
+        </div>
+        <form class="contact-form glass reveal" id="contactForm">
+          <div class="form-row"><label>Your name<input type="text" name="name" placeholder="Enter your name" required></label><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label></div>
+          <label>Subject<input type="text" name="subject" placeholder="What would you like to discuss?" required></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Write your message here..." required></textarea></label>
+          <button class="btn btn-primary submit-btn" type="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="form-note" id="formNote">This form opens your email app to send the message.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#top">MP<span>.</span></a><p>© <span id="year"></span> Mohit Pachauri · Designed with purpose, built with code.</p><a href="#top" class="back-top">Back to top ↑</a></div></footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
